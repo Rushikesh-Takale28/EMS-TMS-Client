@@ -141,19 +141,7 @@ useEffect(() => {
         alert("Authentication token not found. Please log in again.");
         return;
       }
-useEffect(() => {
-  const isOpen = showModal || selectedRow;
 
-  if (isOpen) {
-    document.body.style.overflow = "hidden";   // ✅ only this
-  } else {
-    document.body.style.overflow = "auto";
-  }
-
-  return () => {
-    document.body.style.overflow = "auto";
-  };
-}, [showModal, selectedRow]);
      
     
 
